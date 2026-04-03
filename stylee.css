@@ -1,0 +1,105 @@
+.main-container {
+    height: 600px;
+    /* border: 3px solid red; */
+    margin: 20px;
+}
+
+.child-container-1 {
+    height: 300px;
+    /* border: 2px solid green; */
+
+}
+
+
+
+.sub-container1 {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    /* border: 2px solid yellow; */
+    padding: 20px;
+    position: relative;
+
+}
+
+.sub-container2 {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    /* border: 2px solid yellow; */
+    padding: 20px;
+    position: relative;
+}
+
+.sub-container3 {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    /* border: 2px solid yellow; */
+    padding: 20px;
+    position: relative;
+}
+
+.sub-container4 {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    /* border: 2px solid yellow; */
+    padding: 20px;
+    position: relative;
+}
+
+img {
+    width: 100%;
+
+}
+
+h3 {
+    background-color: black;
+    font: bold;
+    color: white;
+    position: absolute;
+    top: 0px;
+
+}
+
+.child-container-2 {
+    height: 300px;
+    /* border: 2px solid green; */
+}
+
+.sub-container-5 {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    /* border: 2px solid yellow; */
+    padding: 20px;
+    position: relative;
+}
+
+.sub-container-6 {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    /* border: 2px solid yellow; */
+    padding: 20px;
+    position: relative;
+}
+
+.sub-container-7 {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    /* border: 2px solid yellow; */
+    padding: 20px;
+    position: relative;
+}
+
+.sub-container-8 {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    /* border: 2px solid yellow; */
+    padding: 20px;
+    position: relative;
+}
